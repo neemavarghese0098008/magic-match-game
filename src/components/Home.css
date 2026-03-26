@@ -1,0 +1,61 @@
+.home {
+  height: 100vh;
+
+  background-image: url("https://img.freepik.com/premium-photo/abstract-futuristic-gaming-background-generative-ai_913967-10663.jpg");
+  background-size: cover;        /* full screen */
+  background-position: center;   /* center image */
+  background-repeat: no-repeat;
+
+  color: white;
+  text-align: center;
+  padding: 40px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.home-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #ff7eb3, #ff758c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.desc {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.rules {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+.rules ul {
+  text-align: left;
+}
+
+.start-btn {
+  margin-top: 30px;
+  padding: 12px 25px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ff7eb3;
+}
